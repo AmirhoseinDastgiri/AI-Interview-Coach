@@ -1,0 +1,20 @@
+# AI Interview Coach theme: dark navy surfaces with a teal accent.
+# Only [theme] is set (no [theme.light] / [theme.dark]), so the dark look is locked.
+# Contrast (WCAG): body text on background 14.8:1; white button text on primary 4.5:1;
+# links on background 9.4:1; primary against background 3.9:1.
+
+[theme]
+base = "dark"
+
+primaryColor = "#0F857A"             # Teal: buttons, slider, focus, active elements
+backgroundColor = "#0B1A2E"          # Dark navy page background
+secondaryBackgroundColor = "#14263F" # Slightly lighter navy: inputs, chat input, expander
+textColor = "#E6EDF5"                # Near-white body text
+linkColor = "#2DD4BF"                # Lighter teal for links, readable on navy
+borderColor = "#2A4160"              # Subtle navy borders
+
+baseRadius = "medium"
+font = "sans-serif"
+
+paddingTop = "2rem"
+paddingBottom = "3rem"
